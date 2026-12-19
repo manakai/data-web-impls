@@ -12,10 +12,10 @@ IO::HTML~1.004
 LWP::MediaTypes~6.05
 MIME::Base32~1.303
 MIME::Base64~3.16
-Net::SSLeay~1.98
+Net::SSLeay~2.00
 Path::Class~0.37
 Path::Tiny~0.150
 Scalar::Util~1.71
-Time::Zone~2.38
+Time::Zone~2.39
 URI~5.40
 common::sense~3.75
