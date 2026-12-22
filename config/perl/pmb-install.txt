@@ -16,6 +16,6 @@ Net::SSLeay~2.00
 Path::Class~0.37
 Path::Tiny~0.150
 Scalar::Util~1.71
-Time::Zone~2.39
+Time::Zone~2.40
 URI~5.40
 common::sense~3.75
